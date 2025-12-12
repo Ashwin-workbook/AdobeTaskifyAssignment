@@ -1,0 +1,24 @@
+// ...existing code...
+/* Basic styles for the tasks list */
+:host {
+  display: block;
+  padding: 16px;
+}
+
+.tasks-list {
+  display: grid;
+  gap: 12px;
+}
+
+.task-card {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+/* Add more styles as needed */

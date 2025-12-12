@@ -1,0 +1,55 @@
+<div class="container mt-4" style="max-width: 600px;">
+  <h3 class="mb-3">{{ isEdit ? 'Edit Task' : 'Create New Task' }}</h3>
+
+  <form [formGroup]="form" (ngSubmit)="submit()">
+
+    <!-- Title -->
+    <div class="mb-3">
+      <label class="form-label">Title</label>
+      <input type="text" class="form-control" formControlName="title" placeholder="Enter task title">
+      <div class="text-danger" *ngIf="form.get('title')?.touched && form.get('title')?.invalid">
+        Title is required.
+      </div>
+    </div>
+
+    <!-- Description -->
+    <div class="mb-3">
+      <label class="form-label">Description</label>
+      <textarea class="form-control" rows="3" formControlName="description"></textarea>
+    </div>
+
+    <!-- Due Date -->
+    <div class="mb-3">
+      <label class="form-label">Due Date</label>
+      <input type="date" class="form-control" formControlName="dueDate">
+    </div>
+
+    <!-- Priority -->
+    <div class="mb-3">
+      <label class="form-label">Priority</label>
+      <select class="form-select" formControlName="priority">
+        <option value="Low">Low</option>
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+      </select>
+    </div>
+
+    <!-- Status -->
+    <div class="mb-3">
+      <label class="form-label">Status</label>
+      <select class="form-select" formControlName="status">
+        <option value="Pending">Pending</option>
+        <option value="Completed">Completed</option>
+      </select>
+    </div>
+
+    <!-- Buttons -->
+    <div class="d-flex gap-2">
+      <button class="btn btn-primary" [disabled]="form.invalid">
+        {{ isEdit ? 'Update' : 'Create' }}
+      </button>
+
+      <button type="button" class="btn btn-secondary" (click)="cancel()">Cancel</button>
+    </div>
+  </form>
+</div>
