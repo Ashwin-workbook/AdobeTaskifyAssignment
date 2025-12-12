@@ -1,0 +1,278 @@
+{
+	"info": {
+		"_postman_id": "960962a0-9aa2-4830-9775-de704eab1347",
+		"name": "New Collection",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "22743946"
+	},
+	"item": [
+		{
+			"name": "Login",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1laWQiOiIxIiwidW5pcXVlX25hbWUiOiJhc2h3aW4iLCJuYmYiOjE3NjU0NTE4MjAsImV4cCI6MTc2NTQ1NTQyMCwiaWF0IjoxNzY1NDUxODIwLCJpc3MiOiJUYXNraWZ5IiwiYXVkIjoiVGFza2lmeVVzZXJzIn0.-5",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"userName\": \"ashwin\",\r\n  \"password\": \"ashwinpwd\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:7091/api/Auth/login",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7091",
+					"path": [
+						"api",
+						"Auth",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Register",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1laWQiOiIxIiwidW5pcXVlX25hbWUiOiJhc2h3aW4iLCJuYmYiOjE3NjU0NTE4MjAsImV4cCI6MTc2NTQ1NTQyMCwiaWF0IjoxNzY1NDUxODIwLCJpc3MiOiJUYXNraWZ5IiwiYXVkIjoiVGFza2lmeVVzZXJzIn0.-5",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"userName\": \"ashwin\",\r\n  \"password\": \"ashwinpwd\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:7091/api/Auth/register",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7091",
+					"path": [
+						"api",
+						"Auth",
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GetTasksWithFilter",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1laWQiOiIxIiwidW5pcXVlX25hbWUiOiJhc2h3aW4iLCJuYmYiOjE3NjU0NTE4MjAsImV4cCI6MTc2NTQ1NTQyMCwiaWF0IjoxNzY1NDUxODIwLCJpc3MiOiJUYXNraWZ5IiwiYXVkIjoiVGFza2lmeVVzZXJzIn0.-5QA-NJUS_1-SabonQOfdeRVIvcL6b_ikb8mIMLWIwQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:7091/api/Tasks?status=Completed&priority=Medium",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7091",
+					"path": [
+						"api",
+						"Tasks"
+					],
+					"query": [
+						{
+							"key": "status",
+							"value": "Completed"
+						},
+						{
+							"key": "priority",
+							"value": "Medium"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GetTasksWithId",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1laWQiOiIxIiwidW5pcXVlX25hbWUiOiJhc2h3aW4iLCJuYmYiOjE3NjU0NTE4MjAsImV4cCI6MTc2NTQ1NTQyMCwiaWF0IjoxNzY1NDUxODIwLCJpc3MiOiJUYXNraWZ5IiwiYXVkIjoiVGFza2lmeVVzZXJzIn0.-5QA-NJUS_1-SabonQOfdeRVIvcL6b_ikb8mIMLWIwQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:7091/api/Tasks/1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7091",
+					"path": [
+						"api",
+						"Tasks",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CreateTask",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1laWQiOiIxIiwidW5pcXVlX25hbWUiOiJhc2h3aW4iLCJuYmYiOjE3NjU0NTI1ODksImV4cCI6MTc2NTQ1NjE4OSwiaWF0IjoxNzY1NDUyNTg5LCJpc3MiOiJUYXNraWZ5IiwiYXVkIjoiVGFza2lmeVVzZXJzIn0.VZC3kHZVT1xa9N_zsV1qyo9t-LX3D753Gqb7cpTZfBA",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"id\":1,\r\n  \"title\": \"Buy groceries\",\r\n  \"description\": \"Purchase milk, bread, and eggs\",\r\n  \"dueDate\": \"2025-01-15T10:00:00\",\r\n  \"priority\": \"Medium\",\r\n  \"status\": \"Completed\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:7091/api/Tasks",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7091",
+					"path": [
+						"api",
+						"Tasks"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "UpdateTask",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1laWQiOiIxIiwidW5pcXVlX25hbWUiOiJhc2h3aW4iLCJuYmYiOjE3NjU0NTI1ODksImV4cCI6MTc2NTQ1NjE4OSwiaWF0IjoxNzY1NDUyNTg5LCJpc3MiOiJUYXNraWZ5IiwiYXVkIjoiVGFza2lmeVVzZXJzIn0.VZC3kHZVT1xa9N_zsV1qyo9t-LX3D753Gqb7cpTZfBA",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"id\":1,\r\n  \"title\": \"Buy groceries\",\r\n  \"description\": \"Purchase milk, bread, and eggs\",\r\n  \"dueDate\": \"2025-01-15T10:00:00\",\r\n  \"priority\": \"Medium\",\r\n  \"status\": \"Completed\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:7091/api/Tasks",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7091",
+					"path": [
+						"api",
+						"Tasks"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "DeleteTask",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1laWQiOiIxIiwidW5pcXVlX25hbWUiOiJhc2h3aW4iLCJuYmYiOjE3NjU0NTI1ODksImV4cCI6MTc2NTQ1NjE4OSwiaWF0IjoxNzY1NDUyNTg5LCJpc3MiOiJUYXNraWZ5IiwiYXVkIjoiVGFza2lmeVVzZXJzIn0.VZC3kHZVT1xa9N_zsV1qyo9t-LX3D753Gqb7cpTZfBA",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"id\":1,\r\n  \"title\": \"Buy groceries\",\r\n  \"description\": \"Purchase milk, bread, and eggs\",\r\n  \"dueDate\": \"2025-01-15T10:00:00\",\r\n  \"priority\": \"Medium\",\r\n  \"status\": \"Completed\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:7091/api/Tasks",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7091",
+					"path": [
+						"api",
+						"Tasks"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
